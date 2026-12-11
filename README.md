@@ -124,9 +124,6 @@ Proje, ödevin zorunlu kurallarına göre yazılmıştır:
 ```
 
 ## Hazırlayan
-Ceylin ertürk
-26360859058
+- **Ad Soyad:** _(Ceylin ertürk)_
+- **Öğrenci No:** _(26360859058)_
 
-- **Ad Soyad:** _(doldurunuz)_
-- **Öğrenci No:** _(doldurunuz)_
-- **Şube:** _(doldurunuz)_
